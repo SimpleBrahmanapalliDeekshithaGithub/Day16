@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DockerMvcApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55c86d936b26b494d43fe8d73dafa1bc3688ad81")]
 [assembly: System.Reflection.AssemblyProductAttribute("DockerMvcApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DockerMvcApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
